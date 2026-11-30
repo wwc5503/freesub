@@ -6,10 +6,10 @@ log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - wwc503
   type: ss
-  server: 85.155.226.213
-  port: 2089
-  cipher: chacha20-ietf-poly1305
-  password: R02KmzzSD7PeZ_DosF87xZ7zIn8jLtyP
+  server: 108.181.71.154
+  port: 15996
+  cipher: aes-128-gcm
+  password: 9nuIW2JNgI3NGCl6rrVSIFd2ygog+KNB
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 02 - wwc503
   type: ss
