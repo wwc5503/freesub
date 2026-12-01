@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - wwc503
   type: vless
-  server: 104.18.42.98
+  server: 172.64.190.13
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -20,7 +20,7 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - wwc503
   type: vless
-  server: 172.64.155.209
+  server: 104.18.32.47
   port: 443
   uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
   udp: true
@@ -34,23 +34,23 @@ proxies:
       Host: sinavm2.soft10.ir
 - name: 🌐 其他地区 (Other) 03 - wwc503
   type: vmess
-  server: 104.21.91.53
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: 172.64.229.21
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
+  servername: vmess.lbw666.dpdns.org
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /ws?ed=2048
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: vmess.lbw666.dpdns.org
 - name: 🌐 其他地区 (Other) 04 - wwc503
   type: vless
-  server: 104.18.42.98
+  server: 104.21.219.160
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -64,242 +64,60 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 05 - wwc503
   type: vless
-  server: www.speedtest.net
-  port: 443
-  uuid: ec23f217-23a1-4f62-b98d-ba56070de89c
+  server: 104.21.6.251
+  port: 2087
+  uuid: 71748931-046a-4b26-a61f-81f87950fda5
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: wallweb4.pages.dev
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: wallweb4.pages.dev
-- name: 🌐 其他地区 (Other) 06 - wwc503
-  type: vless
-  server: 141.101.120.172
-  port: 2053
-  uuid: cc05513b-39fb-2d7c-4adb-9235906eedb8
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: demsnp.welnax.ir
-  network: ws
-  ws-opts:
-    path: /d0420e4972
-    headers:
-      Host: demsnp.welnax.ir
-- name: 🌐 其他地区 (Other) 07 - wwc503
-  type: vless
-  server: 104.21.6.186
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 08 - wwc503
-  type: vless
-  server: 104.16.111.102
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 09 - wwc503
-  type: vless
-  server: 104.16.10.22
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 10 - wwc503
-  type: vless
-  server: 172.67.217.240
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 11 - wwc503
-  type: vless
-  server: 104.27.46.35
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 12 - wwc503
-  type: vless
-  server: 172.64.190.13
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 13 - wwc503
-  type: vless
-  server: 104.17.50.227
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 14 - wwc503
-  type: vless
-  server: 104.19.33.25
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 15 - wwc503
-  type: vless
-  server: 104.16.10.48
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 16 - wwc503
-  type: vless
-  server: 104.17.50.53
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 17 - wwc503
-  type: vless
-  server: 104.16.111.102
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 18 - wwc503
-  type: vless
-  server: 104.19.164.155
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 19 - wwc503
-  type: vless
-  server: 104.21.70.228
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 20 - wwc503
-  type: vless
-  server: 104.27.97.42
-  port: 8443
-  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: free.sahanwickramasinghe.com
+  servername: vpn.parsvisit.org
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: free.sahanwickramasinghe.com
-- name: 🌐 其他地区 (Other) 21 - wwc503
+      Host: vpn.parsvisit.org
+- name: 🌐 其他地区 (Other) 06 - wwc503
   type: vless
-  server: 104.16.10.2
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: 104.17.70.206
+  port: 8443
+  uuid: 1acec266-04ee-4769-b96b-402358531dcb
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: highspeed.sahanwickramasinghe.com
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /
     headers:
-      Host: jp3.yohototo.top
+      Host: highspeed.sahanwickramasinghe.com
+- name: 🌐 其他地区 (Other) 07 - wwc503
+  type: vless
+  server: 104.16.241.99
+  port: 2087
+  uuid: 71748931-046a-4b26-a61f-81f87950fda5
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vpn.parsvisit.org
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vpn.parsvisit.org
+- name: 🌐 其他地区 (Other) 08 - wwc503
+  type: vless
+  server: 104.18.32.47
+  port: 443
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: sinavm2.soft10.ir
+  network: ws
+  ws-opts:
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    headers:
+      Host: sinavm2.soft10.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -313,19 +131,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 06 - wwc503
   - 🌐 其他地区 (Other) 07 - wwc503
   - 🌐 其他地区 (Other) 08 - wwc503
-  - 🌐 其他地区 (Other) 09 - wwc503
-  - 🌐 其他地区 (Other) 10 - wwc503
-  - 🌐 其他地区 (Other) 11 - wwc503
-  - 🌐 其他地区 (Other) 12 - wwc503
-  - 🌐 其他地区 (Other) 13 - wwc503
-  - 🌐 其他地区 (Other) 14 - wwc503
-  - 🌐 其他地区 (Other) 15 - wwc503
-  - 🌐 其他地区 (Other) 16 - wwc503
-  - 🌐 其他地区 (Other) 17 - wwc503
-  - 🌐 其他地区 (Other) 18 - wwc503
-  - 🌐 其他地区 (Other) 19 - wwc503
-  - 🌐 其他地区 (Other) 20 - wwc503
-  - 🌐 其他地区 (Other) 21 - wwc503
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -339,18 +144,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 06 - wwc503
   - 🌐 其他地区 (Other) 07 - wwc503
   - 🌐 其他地区 (Other) 08 - wwc503
-  - 🌐 其他地区 (Other) 09 - wwc503
-  - 🌐 其他地区 (Other) 10 - wwc503
-  - 🌐 其他地区 (Other) 11 - wwc503
-  - 🌐 其他地区 (Other) 12 - wwc503
-  - 🌐 其他地区 (Other) 13 - wwc503
-  - 🌐 其他地区 (Other) 14 - wwc503
-  - 🌐 其他地区 (Other) 15 - wwc503
-  - 🌐 其他地区 (Other) 16 - wwc503
-  - 🌐 其他地区 (Other) 17 - wwc503
-  - 🌐 其他地区 (Other) 18 - wwc503
-  - 🌐 其他地区 (Other) 19 - wwc503
-  - 🌐 其他地区 (Other) 20 - wwc503
-  - 🌐 其他地区 (Other) 21 - wwc503
 rules:
 - MATCH,PROXIES
