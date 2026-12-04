@@ -4,31 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 (家宽) - wwc503
+- name: 🇹🇷 土耳其 (Turkey) 01 - wwc503
   type: vless
-  server: 188.114.97.1
-  port: 443
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  server: v2new.nimbaha9.ir
+  port: 8080
+  uuid: 89957791-e6ac-4c07-a2b2-ea0af997a433
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: orc.a56.me
   network: ws
   ws-opts:
-    path: /cdnws
+    path: /XDS45
     headers:
-      Host: orc.a56.me
+      Host: v2new.nimbaha9.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - wwc503
+  - 🇹🇷 土耳其 (Turkey) 01 - wwc503
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - wwc503
+  - 🇹🇷 土耳其 (Turkey) 01 - wwc503
 rules:
 - MATCH,PROXIES

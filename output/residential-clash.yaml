@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 (家宽) - wwc503
+- name: 🇳🇱 荷兰 (Netherlands) 01 (家宽) - wwc503
   type: vless
-  server: 188.114.97.1
+  server: 162.159.153.4
   port: 443
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: orc.a56.me
+  servername: rAyAn-007.mAxImA.DpDnS.OrG
   network: ws
   ws-opts:
-    path: /cdnws
+    path: /
     headers:
-      Host: orc.a56.me
+      Host: rAyAn-007.mAxImA.DpDnS.OrG
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - wwc503
+  - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - wwc503
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - wwc503
+  - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - wwc503
 rules:
 - MATCH,PROXIES
