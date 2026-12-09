@@ -6,9 +6,9 @@ log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - wwc503
   type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  server: 0:0:0:0:0:ffff:8d0b:9561
+  port: 666
+  uuid: rootface
   alterId: 0
   cipher: auto
   udp: true
@@ -16,10 +16,25 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: /tg@rootface
+    headers:
+      Host: 0:0:0:0:0:ffff:8d0b:9561
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - wwc503
+  type: vmess
+  server: 0:0:0:0:0:ffff:8d0b:9561
+  port: 666
+  uuid: rootface
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /tg@rootface
     headers:
       Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - wwc503
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - wwc503
   type: vmess
   server: 156.245.232.239
   port: 35043
@@ -34,47 +49,96 @@ proxies:
     path: ''
     headers:
       Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - wwc503
-  type: vless
-  server: 91.199.84.134
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: speedtest.net
 - name: 🇭🇰 中国香港 (Hong Kong) 04 - wwc503
   type: vmess
-  server: 47.86.90.31
-  port: 443
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
   network: ws
   ws-opts:
-    path: /ws-vmess
+    path: /
     headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
+      Host: 156.245.232.239
 - name: 🇭🇰 中国香港 (Hong Kong) 05 - wwc503
-  type: vless
-  server: 91.199.84.134
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  type: ss
+  server: 64.90.20.188
+  port: 8388
+  cipher: 2022-blake3-aes-128-gcm
+  password: WmpsNv9xvciLOghDncxbkA==
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: speedtest.net
 - name: 🇭🇰 中国香港 (Hong Kong) 06 - wwc503
+  type: ss
+  server: 38.207.142.92
+  port: 3443
+  cipher: chacha20-ietf-poly1305
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - wwc503
+  type: vmess
+  server: 0:0:0:0:0:ffff:8d0b:9561
+  port: 666
+  uuid: rootface
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /tg@rootface
+    headers:
+      Host: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - wwc503
   type: ss
   server: 213.176.92.148
   port: 40647
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - wwc503
+  type: vless
+  server: 91.199.84.134
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtest.net
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - wwc503
+  type: vmess
+  server: 0:0:0:0:0:ffff:8d0b:9561
+  port: 666
+  uuid: rootface
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /tg@rootface
+    headers:
+      Host: 0:0:0:0:0:ffff:8d0b:9561
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - wwc503
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -86,6 +150,11 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 04 - wwc503
   - 🇭🇰 中国香港 (Hong Kong) 05 - wwc503
   - 🇭🇰 中国香港 (Hong Kong) 06 - wwc503
+  - 🇭🇰 中国香港 (Hong Kong) 07 - wwc503
+  - 🇭🇰 中国香港 (Hong Kong) 08 - wwc503
+  - 🇭🇰 中国香港 (Hong Kong) 09 - wwc503
+  - 🇭🇰 中国香港 (Hong Kong) 10 - wwc503
+  - 🇭🇰 中国香港 (Hong Kong) 11 - wwc503
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -97,5 +166,10 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 04 - wwc503
   - 🇭🇰 中国香港 (Hong Kong) 05 - wwc503
   - 🇭🇰 中国香港 (Hong Kong) 06 - wwc503
+  - 🇭🇰 中国香港 (Hong Kong) 07 - wwc503
+  - 🇭🇰 中国香港 (Hong Kong) 08 - wwc503
+  - 🇭🇰 中国香港 (Hong Kong) 09 - wwc503
+  - 🇭🇰 中国香港 (Hong Kong) 10 - wwc503
+  - 🇭🇰 中国香港 (Hong Kong) 11 - wwc503
 rules:
 - MATCH,PROXIES
