@@ -15,16 +15,13 @@ proxies:
   servername: 45.145.56.78
 - name: 🇸🇨 SC 02 - wwc503
   type: vless
-  server: 196.196.148.85
+  server: 45.145.56.45
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+  servername: 45.145.56.78
 - name: 🇸🇨 SC 03 - wwc503
   type: vless
   server: 45.145.56.45
@@ -36,15 +33,6 @@ proxies:
   servername: 45.145.56.78
 - name: 🇸🇨 SC 04 - wwc503
   type: vless
-  server: leviko-de0840.shopingggg.ir
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 05 - wwc503
-  type: vless
   server: 45.145.56.45
   port: 443
   uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
@@ -52,27 +40,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 45.145.56.78
-- name: 🇸🇨 SC 06 - wwc503
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 07 - wwc503
-  type: vless
-  server: 196.196.148.227
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -82,9 +49,6 @@ proxy-groups:
   - 🇸🇨 SC 02 - wwc503
   - 🇸🇨 SC 03 - wwc503
   - 🇸🇨 SC 04 - wwc503
-  - 🇸🇨 SC 05 - wwc503
-  - 🇸🇨 SC 06 - wwc503
-  - 🇸🇨 SC 07 - wwc503
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -94,8 +58,5 @@ proxy-groups:
   - 🇸🇨 SC 02 - wwc503
   - 🇸🇨 SC 03 - wwc503
   - 🇸🇨 SC 04 - wwc503
-  - 🇸🇨 SC 05 - wwc503
-  - 🇸🇨 SC 06 - wwc503
-  - 🇸🇨 SC 07 - wwc503
 rules:
 - MATCH,PROXIES
