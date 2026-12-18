@@ -27,6 +27,28 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 03 - wwc503
+  type: vmess
+  server: 168.222.66.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 04 - wwc503
+  type: vmess
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 05 - wwc503
   type: ss
   server: 185.93.68.214
   port: 2053
@@ -41,6 +63,8 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01 - wwc503
   - 🇹🇷 土耳其 (Turkey) 02 - wwc503
   - 🇹🇷 土耳其 (Turkey) 03 - wwc503
+  - 🇹🇷 土耳其 (Turkey) 04 - wwc503
+  - 🇹🇷 土耳其 (Turkey) 05 - wwc503
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -49,5 +73,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01 - wwc503
   - 🇹🇷 土耳其 (Turkey) 02 - wwc503
   - 🇹🇷 土耳其 (Turkey) 03 - wwc503
+  - 🇹🇷 土耳其 (Turkey) 04 - wwc503
+  - 🇹🇷 土耳其 (Turkey) 05 - wwc503
 rules:
 - MATCH,PROXIES
