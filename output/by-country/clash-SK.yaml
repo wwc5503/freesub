@@ -14,30 +14,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.83.150.6
+  servername: ''
 - name: 🇸🇰 SK 02 - wwc503
-  type: vmess
-  server: 178.83.150.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇰 SK 03 - wwc503
-  type: vmess
-  server: 178.83.150.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇰 SK 04 - wwc503
   type: vmess
   server: 178.83.150.8
   port: 1270
@@ -48,9 +26,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇰 SK 05 - wwc503
+- name: 🇸🇰 SK 03 - wwc503
   type: vmess
   server: 178.83.150.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 04 - wwc503
+  type: vmess
+  server: 217.79.119.67
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇰 SK 05 - wwc503
+  type: vmess
+  server: 217.79.119.67
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -61,15 +61,26 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 06 - wwc503
   type: vmess
-  server: 217.79.119.67
-  port: 1270
+  server: 178.83.150.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 217.79.119.67
+  servername: ''
+- name: 🇸🇰 SK 07 - wwc503
+  type: vmess
+  server: 178.83.150.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.83.150.6
 proxy-groups:
 - name: PROXIES
   type: select
@@ -81,6 +92,7 @@ proxy-groups:
   - 🇸🇰 SK 04 - wwc503
   - 🇸🇰 SK 05 - wwc503
   - 🇸🇰 SK 06 - wwc503
+  - 🇸🇰 SK 07 - wwc503
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -92,5 +104,6 @@ proxy-groups:
   - 🇸🇰 SK 04 - wwc503
   - 🇸🇰 SK 05 - wwc503
   - 🇸🇰 SK 06 - wwc503
+  - 🇸🇰 SK 07 - wwc503
 rules:
 - MATCH,PROXIES
