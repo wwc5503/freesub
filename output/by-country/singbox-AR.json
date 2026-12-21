@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇷 AR 01 - wwc503"
+        "🇦🇷 AR 01 - wwc503",
+        "🇦🇷 AR 02 - wwc503",
+        "🇦🇷 AR 03 - wwc503",
+        "🇦🇷 AR 04 - wwc503",
+        "🇦🇷 AR 05 - wwc503"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇷 AR 01 - wwc503"
+        "🇦🇷 AR 01 - wwc503",
+        "🇦🇷 AR 02 - wwc503",
+        "🇦🇷 AR 03 - wwc503",
+        "🇦🇷 AR 04 - wwc503",
+        "🇦🇷 AR 05 - wwc503"
       ],
       "url": "https://www.google.com/generate_204"
     },
