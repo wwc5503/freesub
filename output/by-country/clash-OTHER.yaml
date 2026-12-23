@@ -6,60 +6,104 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - wwc503
   type: vless
-  server: 172.67.145.14
+  server: 104.21.84.217
   port: 443
-  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+  servername: ws.holograms.media
   network: ws
   ws-opts:
-    path: /api/ws
+    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
-      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
+      Host: ws.holograms.media
 - name: 🌐 其他地区 (Other) 02 - wwc503
   type: vless
-  server: 104.27.110.37
+  server: 104.18.41.190
   port: 443
-  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+  servername: ex3r.qzz.io
   network: ws
   ws-opts:
-    path: /api/ws
+    path: /sg-orcl
     headers:
-      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
+      Host: ex3r.qzz.io
 - name: 🌐 其他地区 (Other) 03 - wwc503
   type: vless
-  server: 104.21.73.135
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  server: 104.17.145.43
+  port: 8443
+  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+  servername: uk.safebridge.ir
   network: ws
   ws-opts:
-    path: /api/ws
+    path: /
     headers:
-      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
+      Host: uk.safebridge.ir
 - name: 🌐 其他地区 (Other) 04 - wwc503
+  type: vmess
+  server: 104.18.37.116
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 05 - wwc503
   type: vless
-  server: 104.27.124.133
+  server: 172.64.146.66
   port: 443
-  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+  servername: ex3r.qzz.io
   network: ws
   ws-opts:
-    path: /api/ws
+    path: /sg-orcl
     headers:
-      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
+      Host: ex3r.qzz.io
+- name: 🌐 其他地区 (Other) 06 - wwc503
+  type: vmess
+  server: 104.21.0.1
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 07 - wwc503
+  type: vless
+  server: 104.21.84.217
+  port: 443
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ws.holograms.media
+  network: ws
+  ws-opts:
+    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: ws.holograms.media
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,6 +113,9 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - wwc503
   - 🌐 其他地区 (Other) 03 - wwc503
   - 🌐 其他地区 (Other) 04 - wwc503
+  - 🌐 其他地区 (Other) 05 - wwc503
+  - 🌐 其他地区 (Other) 06 - wwc503
+  - 🌐 其他地区 (Other) 07 - wwc503
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -78,5 +125,8 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - wwc503
   - 🌐 其他地区 (Other) 03 - wwc503
   - 🌐 其他地区 (Other) 04 - wwc503
+  - 🌐 其他地区 (Other) 05 - wwc503
+  - 🌐 其他地区 (Other) 06 - wwc503
+  - 🌐 其他地区 (Other) 07 - wwc503
 rules:
 - MATCH,PROXIES
