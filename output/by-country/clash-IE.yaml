@@ -13,7 +13,18 @@ proxies:
   udp: true
 - name: 🇮🇪 IE 02 - wwc503
   type: vmess
-  server: 149.34.243.244
+  server: 151.245.149.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇪 IE 03 - wwc503
+  type: vmess
+  server: 151.245.149.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -21,7 +32,29 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 149.34.243.244
+  servername: 151.245.149.17
+- name: 🇮🇪 IE 04 - wwc503
+  type: vmess
+  server: 151.245.149.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.245.149.15
+- name: 🇮🇪 IE 05 - wwc503
+  type: vmess
+  server: 151.245.149.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -29,6 +62,9 @@ proxy-groups:
   - AUTO
   - 🇮🇪 IE 01 - wwc503
   - 🇮🇪 IE 02 - wwc503
+  - 🇮🇪 IE 03 - wwc503
+  - 🇮🇪 IE 04 - wwc503
+  - 🇮🇪 IE 05 - wwc503
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -36,5 +72,8 @@ proxy-groups:
   proxies:
   - 🇮🇪 IE 01 - wwc503
   - 🇮🇪 IE 02 - wwc503
+  - 🇮🇪 IE 03 - wwc503
+  - 🇮🇪 IE 04 - wwc503
+  - 🇮🇪 IE 05 - wwc503
 rules:
 - MATCH,PROXIES
