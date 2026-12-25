@@ -14,26 +14,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇱🇰 LK 02 - wwc503
-  type: vmess
-  server: 95.134.118.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇱🇰 LK 03 - wwc503
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇰 LK 04 - wwc503
   type: vmess
   server: 95.134.118.15
   port: 11371
@@ -43,8 +25,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇰 LK 05 - wwc503
+  servername: ''
+- name: 🇱🇰 LK 03 - wwc503
   type: vmess
   server: 95.134.118.8
   port: 1270
@@ -55,9 +37,27 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇱🇰 LK 04 - wwc503
+  type: ss
+  server: 95.134.118.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇱🇰 LK 05 - wwc503
+  type: vmess
+  server: 95.134.118.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇱🇰 LK 06 - wwc503
   type: vmess
-  server: 95.134.118.6
+  server: 158.173.246.98
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -68,18 +68,18 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 07 - wwc503
   type: vmess
-  server: 158.173.246.98
-  port: 11371
+  server: 95.134.118.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇱🇰 LK 08 - wwc503
   type: vmess
-  server: 95.134.118.6
+  server: 95.134.118.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -87,7 +87,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 09 - wwc503
   type: vmess
   server: 95.134.118.8
@@ -98,11 +98,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 10 - wwc503
   type: vmess
-  server: 95.134.118.15
-  port: 11371
+  server: 95.134.118.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -112,17 +112,6 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 11 - wwc503
   type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 12 - wwc503
-  type: vmess
   server: 95.134.118.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -131,102 +120,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 13 - wwc503
-  type: vmess
-  server: 95.134.118.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇰 LK 14 - wwc503
-  type: vmess
-  server: 95.134.118.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇰 LK 15 - wwc503
-  type: vmess
-  server: 95.134.118.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇰 LK 16 - wwc503
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 17 - wwc503
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇰 LK 18 - wwc503
-  type: vmess
-  server: 95.134.118.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 19 - wwc503
-  type: vmess
-  server: 95.134.118.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 95.134.118.8
-- name: 🇱🇰 LK 20 - wwc503
-  type: vmess
-  server: 95.134.118.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 21 - wwc503
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -243,16 +137,6 @@ proxy-groups:
   - 🇱🇰 LK 09 - wwc503
   - 🇱🇰 LK 10 - wwc503
   - 🇱🇰 LK 11 - wwc503
-  - 🇱🇰 LK 12 - wwc503
-  - 🇱🇰 LK 13 - wwc503
-  - 🇱🇰 LK 14 - wwc503
-  - 🇱🇰 LK 15 - wwc503
-  - 🇱🇰 LK 16 - wwc503
-  - 🇱🇰 LK 17 - wwc503
-  - 🇱🇰 LK 18 - wwc503
-  - 🇱🇰 LK 19 - wwc503
-  - 🇱🇰 LK 20 - wwc503
-  - 🇱🇰 LK 21 - wwc503
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -269,15 +153,5 @@ proxy-groups:
   - 🇱🇰 LK 09 - wwc503
   - 🇱🇰 LK 10 - wwc503
   - 🇱🇰 LK 11 - wwc503
-  - 🇱🇰 LK 12 - wwc503
-  - 🇱🇰 LK 13 - wwc503
-  - 🇱🇰 LK 14 - wwc503
-  - 🇱🇰 LK 15 - wwc503
-  - 🇱🇰 LK 16 - wwc503
-  - 🇱🇰 LK 17 - wwc503
-  - 🇱🇰 LK 18 - wwc503
-  - 🇱🇰 LK 19 - wwc503
-  - 🇱🇰 LK 20 - wwc503
-  - 🇱🇰 LK 21 - wwc503
 rules:
 - MATCH,PROXIES

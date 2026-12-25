@@ -21,7 +21,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 89.40.166.6
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
