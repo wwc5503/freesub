@@ -6,20 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇰 DK 01 - wwc503",
-        "🇩🇰 DK 02 - wwc503",
-        "🇩🇰 DK 03 - wwc503",
-        "🇩🇰 DK 04 - wwc503"
+        "🇩🇰 DK 01 - wwc503"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇰 DK 01 - wwc503",
-        "🇩🇰 DK 02 - wwc503",
-        "🇩🇰 DK 03 - wwc503",
-        "🇩🇰 DK 04 - wwc503"
+        "🇩🇰 DK 01 - wwc503"
       ],
       "url": "https://www.google.com/generate_204"
     },
