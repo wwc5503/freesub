@@ -23,17 +23,12 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇫🇮 FI 03 - wwc503
-  type: vless
-  server: 66.151.34.234
-  port: 443
-  uuid: c5499b59-f1f5-4245-83b7-dcc057ca4971
+  type: ss
+  server: 2.56.179.86
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: UtWhjh720Kl0Lsi5C8Y6qa65WZI5I4sW
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY
-  servername: 5post-gate.x5.ru
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
