@@ -5,19 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇹 LT 01 - wwc503
+  type: ss
+  server: 87.86.208.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇱🇹 LT 02 - wwc503
   type: vmess
-  server: 87.86.208.8
-  port: 1270
+  server: 87.86.208.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.86.208.8
-- name: 🇱🇹 LT 02 - wwc503
+  servername: xmfhlpy.com
+- name: 🇱🇹 LT 03 - wwc503
   type: vmess
-  server: 87.86.208.8
+  server: 87.86.208.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -26,7 +33,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇹 LT 03 - wwc503
+- name: 🇱🇹 LT 04 - wwc503
   type: vmess
   server: 87.86.208.6
   port: 11371
@@ -36,11 +43,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇱🇹 LT 04 - wwc503
+  servername: ''
+- name: 🇱🇹 LT 05 - wwc503
   type: vmess
-  server: 87.86.208.6
-  port: 11371
+  server: 87.86.208.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -57,6 +64,7 @@ proxy-groups:
   - 🇱🇹 LT 02 - wwc503
   - 🇱🇹 LT 03 - wwc503
   - 🇱🇹 LT 04 - wwc503
+  - 🇱🇹 LT 05 - wwc503
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,5 +74,6 @@ proxy-groups:
   - 🇱🇹 LT 02 - wwc503
   - 🇱🇹 LT 03 - wwc503
   - 🇱🇹 LT 04 - wwc503
+  - 🇱🇹 LT 05 - wwc503
 rules:
 - MATCH,PROXIES
